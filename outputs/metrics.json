@@ -1,0 +1,8 @@
+{
+  "auc_scores": {
+    "Logistic Regression": 0.8689346786035715,
+    "Random Forest": 0.8687186774667235,
+    "XGBoost": 0.8842859172943016
+  },
+  "best_model": "XGBoost"
+}
